@@ -36,7 +36,10 @@ Todos se ejecutan desde la raíz del proyecto, en una terminal:
 
 ## 🌐 Despliegue
 
-El sitio se desplegará en [Vercel](https://vercel.com) cuando esté listo. *(Pendiente)*
+El sitio está publicado en Vercel: **<https://codemimi-portfolio.vercel.app/>**
+
+La integración con GitHub está activa: cada `git push` a la rama `main`
+construye y publica una nueva versión automáticamente.
 
 ## 🔧 Nota técnica
 

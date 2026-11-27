@@ -4,7 +4,7 @@
 
 - **Qué es**: portfolio personal de codemimi, que lo usará también para aprender desarrollo web.
 - **Stack**: Astro 7 + TypeScript (strict). Gestor de paquetes: npm. Node se gestiona con **fnm** (v26 instalada).
-- **Despliegue**: Vercel, cuando el proyecto esté listo (aún NO configurado; no desplegar sin confirmación).
+- **Despliegue**: Vercel, proyecto `codemimi-portfolio`, publicado en https://codemimi-portfolio.vercel.app/. Integración Git activa: cada push a `main` redespliega automáticamente. No cambies la configuración de Vercel, el dominio ni la visibilidad del repo sin confirmación explícita.
 - **GitHub**: cuenta `codemimi-lab`, repositorio `portfolio` (público), remoto por SSH.
 
 ## Perfil de la persona (MUY IMPORTANTE)
