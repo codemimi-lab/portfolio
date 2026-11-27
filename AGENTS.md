@@ -38,8 +38,9 @@ Todas las reglas siguientes existen para acompañarla sin abrumarla.
    export PATH="$HOME/.local/share/fnm:$PATH" && eval "$(fnm env --shell bash)"
    ```
 3. **Cambios mínimos y consistentes**: respeta la estructura y estilo del proyecto (indentación con tabs en archivos `.astro`, como viene del template).
-4. **No borres ni sobrescribas trabajo de la persona** sin revisar antes qué hay en los archivos.
-5. **No despliegues, no publiques y no cambies la visibilidad del repo** sin confirmación explícita.
+4. **CPU sin AVX2/BMI2 (importante)**: la máquina de la persona tiene un procesador x64 tipo Ivy Bridge (AVX sí, AVX2/BMI2 no). El compilador nativo de Astro 7 en su versión `0.5.3` produce `Illegal instruction (core dumped)` en esta CPU (regresión conocida: https://github.com/withastro/compiler-rs/issues/220). **Solución aplicada**: `overrides` en `package.json` fijando `@astrojs/compiler-rs` a `0.5.2` (versión sin instrucciones BMI2, verificada en esta máquina). No elimines ese override hasta que una versión posterior a `0.5.3` corrija el problema upstream; antes de quitarlo, verifica que `npm run dev` y `npm run build` funcionan. Nota: el fallback WASI (`NAPI_RS_FORCE_WASI`) NO se usa porque npm elimina el paquete wasm32 en cada `npm install` normal.
+5. **No borres ni sobrescribas trabajo de la persona** sin revisar antes qué hay en los archivos.
+6. **No despliegues, no publiques y no cambies la visibilidad del repo** sin confirmación explícita.
 
 ## Development (instrucciones del template de Astro)
 

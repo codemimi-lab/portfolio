@@ -38,6 +38,14 @@ Todos se ejecutan desde la raíz del proyecto, en una terminal:
 
 El sitio se desplegará en [Vercel](https://vercel.com) cuando esté listo. *(Pendiente)*
 
+## 🔧 Nota técnica
+
+Este equipo tiene un procesador sin las instrucciones `AVX2`/`BMI2`. La versión `0.5.3` del
+compilador de Astro 7 las requiere y falla con `Illegal instruction`
+([issue #220](https://github.com/withastro/compiler-rs/issues/220)).
+Por eso `package.json` fija el compilador a `0.5.2` mediante `overrides`.
+Cuando Astro publique una versión corregida, se podrá quitar ese override.
+
 ## 📚 Recursos que estoy usando para aprender
 
 - [Documentación de Astro](https://docs.astro.build)
