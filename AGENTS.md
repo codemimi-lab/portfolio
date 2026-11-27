@@ -1,5 +1,8 @@
 # AGENTS.md — Reglas para asistentes de IA
 
+> Reglas generales (privacidad, stack, método, entorno): `~/.config/opencode/AGENTS.md`.
+> Este archivo solo añade lo específico de este proyecto.
+
 ## Contexto del proyecto
 
 - **Qué es**: portfolio personal de codemimi, que lo usará también para aprender desarrollo web.
@@ -32,7 +35,7 @@ Todas las reglas siguientes existen para acompañarla sin abrumarla.
 
 ## Reglas técnicas
 
-1. **Git**: los commits se firman con SSH (`gpg.format=ssh`, clave `~/.ssh/id_ed25519.pub`). La firma ya está configurada: **nunca la desactives** ni uses `--no-gpg-sign`. Usuario: `codemimi <mirandaheigu@gmail.com>`.
+1. **Git**: los commits se firman con SSH (`gpg.format=ssh`, clave `~/.ssh/id_ed25519.pub`). La firma ya está configurada: **nunca la desactives** ni uses `--no-gpg-sign`. Usuario: `codemimi` con correo noreply de GitHub (ver `git config user.email`); nunca correo personal en contenido público.
 2. **Node**: usa la versión gestionada por fnm. En shells no interactivos, carga fnm primero:
    ```sh
    export PATH="$HOME/.local/share/fnm:$PATH" && eval "$(fnm env --shell bash)"
