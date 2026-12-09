@@ -8,26 +8,28 @@ interface Props {
 	description: string;
 	url: string;
 	tags: string[];
-	// Prop opcional: no todas las tarjetas tienen repo de código.
+	// Props opcionales: no todas las tarjetas tienen repo o botón de acción.
 	repoUrl?: string;
+	actionLabel?: string;
 }
 
 // Astro.props contiene los datos recibidos. Los "desestructuramos"
 // para usarlos como variables normales.
-const { title, description, url, tags, repoUrl } = Astro.props;
+const { title, description, url, tags, repoUrl, actionLabel } = Astro.props;
 ---
 
 <article class="card">
-	<h3><a href={url}>{title}</a></h3>
+	<h3>{title}</h3>
 	<p>{description}</p>
 	<ul class="tags">
 		{tags.map((tag) => <li>{tag}</li>)}
 	</ul>
-	{repoUrl && (
-		<p class="code-link">
-			<a href={repoUrl}>Código ↗</a>
-		</p>
-	)}
+	<p class="links">
+		{actionLabel && (
+			<a class="action" href={url}>{actionLabel}</a>
+		)}
+		{repoUrl && <a class="code" href={repoUrl}>Código ↗</a>}
+	</p>
 </article>
 
 <style>
@@ -47,15 +49,6 @@ const { title, description, url, tags, repoUrl } = Astro.props;
 	h3 {
 		margin: 0 0 0.5rem;
 		font-size: 1.15rem;
-	}
-
-	h3 a {
-		color: var(--text);
-		text-decoration: none;
-	}
-
-	h3 a:hover {
-		color: var(--accent);
 	}
 
 	p {
@@ -81,8 +74,28 @@ const { title, description, url, tags, repoUrl } = Astro.props;
 		border-radius: 999px;
 	}
 
-	.code-link {
-		margin: 0.9rem 0 0;
+	.links {
+		display: flex;
+		align-items: center;
+		gap: 1rem;
+		margin: 1rem 0 0;
+	}
+
+	.action {
+		background: var(--accent);
+		color: #fff;
+		text-decoration: none;
+		font-weight: 600;
+		font-size: 0.9rem;
+		padding: 0.45rem 1rem;
+		border-radius: 8px;
+	}
+
+	.action:hover {
+		background: #5b21b6;
+	}
+
+	.code {
 		font-size: 0.85rem;
 	}
 </style>
