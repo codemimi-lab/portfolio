@@ -26,6 +26,15 @@ const projects = [
 		tags: ['Astro', 'TypeScript', 'CSS'],
 	},
 	{
+		title: 'Mimi Tablas 🍬',
+		description:
+			'Un 2048 con tema pastel recreado desde cero: tablero 4×4, fusiones y récord guardado en el navegador. En construcción: por ahora puedes ver la maqueta del tablero.',
+		url: 'https://mimi-tablas.vercel.app',
+		actionLabel: 'Ver maqueta ▶',
+		repoUrl: 'https://github.com/codemimi-lab/mimi-tablas',
+		tags: ['Astro', 'TypeScript', 'En progreso'],
+	},
+	{
 		title: 'Este portfolio',
 		description:
 			'Mi primer proyecto web: un sitio personal construido con Astro mientras aprendo desarrollo web.',
@@ -89,7 +98,7 @@ const learning = [
 					<div class="cards">
 						{projects.map((project) => <ProjectCard {...project} />)}
 					</div>
-					<p class="note">Tres proyectos y contando: aprendo construyendo. 🌱</p>
+					<p class="note">Cuatro proyectos y contando: aprendo construyendo. 🌱</p>
 				</section>
 
 				<section aria-labelledby="aprendiendo">
