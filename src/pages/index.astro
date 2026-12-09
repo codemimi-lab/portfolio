@@ -8,10 +8,27 @@ import ProjectCard from '../components/ProjectCard.astro';
 // Mis proyectos. Cuando tengas más, solo añade objetos a esta lista.
 const projects = [
 	{
+		title: 'Gusamimi 🐛',
+		description:
+			'Mini Slither.io para un jugador: come orbes, esquiva bots y caza la fruta estrella x2. Pieles personalizables y todo en el navegador con Canvas 2D.',
+		url: 'https://gusamimi.vercel.app',
+		repoUrl: 'https://github.com/codemimi-lab/gusamimi',
+		tags: ['Astro', 'Canvas 2D', 'TypeScript'],
+	},
+	{
+		title: 'Cartas X ⚡',
+		description:
+			'Duelo de cartas de Naruto estilo Top Trumps contra la CPU: elige atributo y reúne las 12 cartas. Estética Game Boy y cartas dibujadas 100% con CSS. Proyecto de fans, sin afiliación.',
+		url: 'https://cartas-x.vercel.app',
+		repoUrl: 'https://github.com/codemimi-lab/cartas-x',
+		tags: ['Astro', 'TypeScript', 'CSS'],
+	},
+	{
 		title: 'Este portfolio',
 		description:
 			'Mi primer proyecto web: un sitio personal construido con Astro mientras aprendo desarrollo web.',
-		url: 'https://github.com/codemimi-lab/portfolio',
+		url: 'https://codemimi-portfolio.vercel.app/',
+		repoUrl: 'https://github.com/codemimi-lab/portfolio',
 		tags: ['Astro', 'TypeScript', 'Git'],
 	},
 ];
@@ -69,7 +86,7 @@ const learning = [
 					<div class="cards">
 						{projects.map((project) => <ProjectCard {...project} />)}
 					</div>
-					<p class="note">Más proyectos pronto: lo importante es empezar. 🌱</p>
+					<p class="note">Tres proyectos y contando: aprendo construyendo. 🌱</p>
 				</section>
 
 				<section aria-labelledby="aprendiendo">
